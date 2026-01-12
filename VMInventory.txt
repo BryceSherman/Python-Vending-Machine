@@ -1,0 +1,28 @@
+A1
+Chocolate Bar
+8
+2.50
+A2
+Potato Chips
+6
+2.25
+B1
+Bottled Water
+10
+2.00
+B2
+Sparkling Soda
+5
+2.75
+C1
+Gummy Candy
+9
+2.10
+C2
+Trail Mix
+7
+3.00
+D1
+Protein Bar
+5
+3.25
